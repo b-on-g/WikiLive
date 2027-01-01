@@ -1,6 +1,6 @@
 {
   "name": "bog_WikiLive_app",
-  "version": "0.0.20261231150002",
+  "version": "0.0.20270101152958",
   "exports": {
     "node": {
       "import": "./node.mjs",
